@@ -189,6 +189,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "NexNish",
+          legalName: "SALIQAH",
           url: SITE_URL,
           description:
             "NexNish is a Dhaka-based web design and development studio offering websites, digital products and free browser tools.",
