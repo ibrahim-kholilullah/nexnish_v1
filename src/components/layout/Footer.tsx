@@ -5,6 +5,7 @@ import { useI18n } from "@/lib/i18n";
 import { NewsletterForm } from "@/components/layout/NewsletterForm";
 import { useContact } from "@/lib/cms/context";
 import { useCms } from "@/lib/cms/context";
+import { BUSINESS_ADDRESS, LEGAL_NAME } from "@/lib/site";
 import { LEGAL_LINKS } from "@/components/legal/LegalPage";
 
 export function Footer() {
@@ -17,6 +18,15 @@ export function Footer() {
         <div className="col-span-2 md:col-span-2">
           <Logo variant="footer" />
           <p className="mt-4 max-w-sm text-sm text-muted-foreground">{t("footer.tagline")}</p>
+          <address className="mt-4 max-w-sm text-sm not-italic leading-relaxed text-muted-foreground">
+            <span className="font-semibold text-foreground">{LEGAL_NAME}</span>
+            <br />
+            {BUSINESS_ADDRESS}
+            <br />
+            <a href={`tel:${contact.phoneTel}`} className="hover:text-foreground">
+              {contact.phoneDisplay}
+            </a>
+          </address>
           <div className="mt-5">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
               Get updates
@@ -111,7 +121,7 @@ export function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 pt-5 pb-24 text-center text-xs text-muted-foreground sm:flex-row sm:text-left sm:px-6 sm:py-5 lg:px-8">
           <div className="flex flex-wrap items-center gap-3">
             <p>
-              © {new Date().getFullYear()} NexNish, a brand of SALIQAH. {t("footer.rights")}
+              © {new Date().getFullYear()} {LEGAL_NAME}. {t("footer.rights")}
             </p>
             <span className="hidden h-3 w-px bg-border sm:inline-block" />
             <nav aria-label="Legal" className="flex flex-wrap items-center gap-3">

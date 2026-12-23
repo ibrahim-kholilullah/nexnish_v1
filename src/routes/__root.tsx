@@ -14,7 +14,7 @@ import appCss from "../styles.css?url";
 import { I18nProvider } from "../lib/i18n";
 import { ThemeProvider } from "../lib/theme";
 import { SITE_URL } from "../lib/seo/jsonld";
-import { CONTACT_EMAIL, PHONE_TEL } from "../lib/site";
+import { CONTACT_EMAIL, LEGAL_NAME, PHONE_TEL } from "../lib/site";
 import { cmsQueryOptions } from "../lib/cms/query";
 import { CmsProvider } from "../lib/cms/context";
 import { Header } from "../components/layout/Header";
@@ -173,7 +173,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Anek+Bangla:wght@400;500;600;700&display=swap",
       },
       {
         rel: "alternate",
@@ -189,10 +189,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "NexNish",
-          legalName: "SALIQAH",
+          legalName: LEGAL_NAME,
           url: SITE_URL,
           description:
-            "NexNish is a Dhaka-based web design and development studio offering websites, digital products and free browser tools.",
+            "NexNish is a Bangladesh-based web design and development studio offering websites, digital products and free browser tools.",
           logo: `${SITE_URL}/android-chrome-512x512.png`,
           email: CONTACT_EMAIL,
           telephone: PHONE_TEL,
@@ -201,7 +201,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             name: "Ibrahim Kholilullah",
             url: "https://ibrahimkholilullah.com/",
           },
-          address: { "@type": "PostalAddress", addressLocality: "Dhaka", addressCountry: "BD" },
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Shop No-05, Kismot Nowapara",
+            addressLocality: "Jashore Sadar",
+            addressRegion: "Jashore",
+            addressCountry: "BD",
+          },
           contactPoint: {
             "@type": "ContactPoint",
             contactType: "customer support",

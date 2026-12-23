@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, MessageCircle, Phone, Send, Loader2 } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, Send, Loader2 } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useI18n } from "@/lib/i18n";
 import { supabase } from "@/integrations/supabase/client";
 import { useContact } from "@/lib/cms/context";
+import { BUSINESS_ADDRESS, LEGAL_NAME } from "@/lib/site";
 import { breadcrumbLd, jsonLdScript, ogImageUrl, ogImageMeta, SITE_URL } from "@/lib/seo/jsonld";
 
 export const Route = createFileRoute("/contact")({
@@ -18,7 +19,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Contact NexNish on WhatsApp or email for a free website, e-commerce or SEO quote. We reply within one business day — based in Dhaka, Bangladesh.",
+          "Contact NexNish on WhatsApp or email for a free website, e-commerce or SEO quote. We reply within one business day — based in Jashore, Bangladesh.",
       },
       { property: "og:title", content: "Contact — NexNish" },
       { property: "og:description", content: "Tell us about your project." },
@@ -147,6 +148,16 @@ function ContactPage() {
                 </div>
               </a>
             ))}
+            <div className="flex items-start gap-4 rounded-2xl border border-border bg-card p-5">
+              <div className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[image:var(--gradient-sunset)] shadow-glow">
+                <MapPin className="h-4 w-4 text-primary-foreground" />
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-wider text-muted-foreground">Address</p>
+                <p className="mt-0.5 font-medium">{LEGAL_NAME}</p>
+                <p className="text-sm text-muted-foreground">{BUSINESS_ADDRESS}</p>
+              </div>
+            </div>
           </div>
 
           <form

@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { useCms, useContact } from "@/lib/cms/context";
+import { BUSINESS_ADDRESS, LEGAL_NAME } from "@/lib/site";
 import type { LegalPageKey } from "@/lib/cms/legal";
 
 export type LegalSection = {
@@ -108,6 +109,10 @@ export function LegalPage({
                 WhatsApp ({PHONE_DISPLAY})
               </a>
               . We usually reply within one business day.
+            </p>
+            <p className="mt-3 text-sm text-muted-foreground">
+              nexnish.com is operated by <strong className="text-foreground">{LEGAL_NAME}</strong>,{" "}
+              {BUSINESS_ADDRESS}.
             </p>
           </section>
         </article>

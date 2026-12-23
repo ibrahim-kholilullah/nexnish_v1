@@ -76,7 +76,7 @@ export const aboutSettings: SettingsDef<AboutSettings> = {
       {
         icon: "rocket",
         title: "How we work",
-        body: "Small Dhaka-based team, fast iteration, transparent pricing. No fluff, no upsells.",
+        body: "Small Bangladesh-based team, fast iteration, transparent pricing. No fluff, no upsells.",
       },
     ],
     storyTitle: "A studio, not a factory.",
@@ -89,7 +89,7 @@ export const aboutSettings: SettingsDef<AboutSettings> = {
       { value: "{services}", label: "Core services" },
     ],
     founderName: "Ibrahim Kholilullah",
-    founderRole: "Web designer & developer · Dhaka, Bangladesh",
+    founderRole: "Web designer & developer · Jashore, Bangladesh",
     founderBio:
       "Ibrahim has spent 6+ years helping businesses grow online with modern, fast and user-friendly websites — from e-commerce stores and institutes to artist studios and personal brands. NexNish is where those projects, digital products and free tools come together under one roof, with the same standards and more hands on deck.",
     founderPhoto: "",

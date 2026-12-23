@@ -7,3 +7,11 @@ export const CONTACT_EMAIL = "nexnishbd@gmail.com";
 export const WHATSAPP_NUMBER = "8801818763824";
 export const PHONE_DISPLAY = "+880 1818-763824";
 export const PHONE_TEL = `+${WHATSAPP_NUMBER}`;
+
+/**
+ * Registered business name and address, exactly as on the trade licence
+ * (Noapara Union Parishad, licence 0968). Meta, Google and D&B compare these with the
+ * licence, so change them only when the licence changes.
+ */
+export const LEGAL_NAME = "NEXNISH";
+export const BUSINESS_ADDRESS = "Shop No-05, Kismot Nowapara, Jashore Sadar, Jashore, Bangladesh";
