@@ -60,7 +60,7 @@ export const Route = createFileRoute("/rss.xml")({
             `      <guid isPermaLink="true">${link}</guid>`,
             `      <pubDate>${date.toUTCString()}</pubDate>`,
             `      <category>${escapeXml(p.category)}</category>`,
-            `      <author>nexnishbd@gmail.com (${escapeXml(p.author)})</author>`,
+            `      <author>contact@nexnish.com (${escapeXml(p.author)})</author>`,
             `      <description>${escapeXml(p.excerpt)}</description>`,
             `    </item>`,
           ].join("\n");
