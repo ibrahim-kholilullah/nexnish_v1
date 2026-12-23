@@ -14,4 +14,5 @@ export const PHONE_TEL = `+${WHATSAPP_NUMBER}`;
  * licence, so change them only when the licence changes.
  */
 export const LEGAL_NAME = "NEXNISH";
-export const BUSINESS_ADDRESS = "Shop No-05, Kismot Nowapara, Jashore Sadar, Jashore, Bangladesh";
+export const BUSINESS_ADDRESS =
+  "Shope No-05, Kismot Nowapara, Jashore, Sadar, Jashore 7401, Bangladesh";

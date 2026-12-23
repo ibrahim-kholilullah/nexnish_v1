@@ -203,9 +203,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           },
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Shop No-05, Kismot Nowapara",
+            streetAddress: "Shope No-05, Kismot Nowapara",
             addressLocality: "Jashore Sadar",
             addressRegion: "Jashore",
+            postalCode: "7401",
             addressCountry: "BD",
           },
           contactPoint: {
